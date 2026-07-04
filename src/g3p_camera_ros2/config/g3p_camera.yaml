@@ -1,0 +1,22 @@
+g3p_camera_node:
+  ros__parameters:
+    rtsp_url: "rtsp://192.168.144.135/live"
+    frame_id: "g3p_camera_optical_frame"
+    camera_name: "g3p_camera"
+    image_topic: "image_raw"
+    camera_info_topic: "camera_info"
+    camera_info_url: ""
+    capture_backend: "ffmpeg"
+    output_encoding: "bgr8"
+    image_width: 960
+    image_height: 544
+    buffer_size: 1
+    open_timeout_ms: 5000
+    read_timeout_ms: 15000
+    reconnect_after_failed_frames: 3
+    reconnect_delay_sec: 1.0
+    publish_rate: 0.0
+    log_fps_interval_sec: 5.0
+    publish_compressed: false
+    compressed_topic: "image_raw/compressed"
+    jpeg_quality: 85
